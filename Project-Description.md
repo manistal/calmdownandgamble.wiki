@@ -38,62 +38,51 @@ There's now a scoreboard so you can watch your friends roll! Ranks from winner t
 
 ## GameModes
 
-#### High-Low
-Game Mode where the highest roller gets paid by the lowest roller the
-difference in their rolls.
+### HiLo
 
-#### Inverse
-The flip of high-low the lowest roller gets paid the difference by the highest.
+Lowest roller pays Highest roller the difference between their two rolls. Bet is upper bound of `/roll` 
 
-#### Big TWOS
-Big Twos is like High-Low but the only rolls go 1-2. If you like tiebreakers
-and suspense, this game is for you. The gold amount in the box corresponds to
-the bet for the game. 
+### Inverse
 
-#### Yahtzee
-Based on the classic game Yahtzee this game mode has players roll 5 digit
-numbers, in attempt to score Yahtzee!
+Highest roller pays Lowest roller the difference between their two rolls. Bet is upper bound of `/roll` 
 
+### Big TWOS
 
+All players `/roll 1-2`, all 1 tiebreakers go into the Losers bracket, and all 2 tiebreakers to the Winners Bracket. Ultimate loser pays Ultimate winner full Bet amount. 
 
+### Yahtzee
 
-## *New* Calm Down and Gamble CLIENT
-New with the latest release we've added a client window! If someone in your
-guild or group is running a Calm Down and Gamble Casino and you have this addon
-installed when they start a game you will be presented with a pop up that helps
-you gamble!
+Based on a simplified set of Yahtzee rules, the 5 numbers resulting from `/roll 11111-99999` are scored by "Yahtzee", "Four of a Kind", "Full House", "Three of a Kind", "Doubles" and "Singles". Lowest score pays Highest score full Bet amount. 
 
-### Slash Commands
-*/cdg* - Shows the calm down and gamble client. Not necessary as it shows
-up when a new game is started, but if you want to bring it up ahead of time you
-can
+### LilOnes
 
-*/cdgchide* - Hides the client
+The inverse of Big TWOS! All players `/roll 1-2`, all 1 tiebreakers go into the Winners bracket, and all 2 tiebreakers to the Losers Bracket. Ultimate loser pays Ultimate winner full Bet amount. 
 
-*/cdgcdisable* - Disables the auto-opening of the client GUI when a new game
-starts
+### Curling
 
-*/cdgcenable* - Enables the auto-opening of the client GUI when a new game
-starts
+Bet amount represents the "Bullseye" number, all players `/roll ` twice the bullseye number. Furthest from the Bullseye Loses and pays Winner closest to the Bullseye difference between their rolls. 
 
-### Buttons 
-*Roll* - Rolls the correct range based on the current game settings
+## Slash Commands
 
-*Enter* - Enters the current game 
+`/cdg` : Toggles the UI between Casino, Player, and Hidden
+`/cdg auto` : Toggles auto showing of Player UI
 
-*Payout* - Automatically trade the winner! First button press opens the trade
-window, second button press adds the money. Just spam the button when you lose
-until the winner accepts the trade. 
+`/cdg stats` : Prints ranking of biggest wins and worst losses
+`/cdg resetStats` : Resets rankings
 
+`/cdg ban <player>` : Adds player to the Ban list
+`/cdg unban <player>` : Removes player from  the ban list
+`/cdg resetBans` : Resets all bans
+
+`/cdg join <channel>` : Set up or join a custom gambling chat channel (should work for communities!)
+`/cdg leave` : Leaves custom gambling channel
+
+`/cdg help` : Displays slash command help
 
 
 ## Source Code!!
-https://github.com/manistal/calmdownandgamble
-
-## Special Thanks
-Phones - Developer
-Spikedude - Beta Tester
-
-[Calm Down] US-Magtheridon - Gambling guild with a raiding problem. 
+https://github.com/manistal/calmdownandgamble  
+[Calm Down] US-Magtheridon - Gambling guild with a raiding problem.   
+[Shh Calm Down] US-Mal'ganis - Shhh, Gamble.   
 
 
