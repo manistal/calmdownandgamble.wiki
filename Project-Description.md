@@ -64,22 +64,22 @@ Bet amount represents the "Bullseye" number, all players `/roll ` twice the bull
 
 ## Slash Commands
 
-`/cdg` : Toggles the UI between Casino, Player, and Hidden
-`/cdg auto` : Toggles auto showing of Player UI
+`/cdg` : Toggles the UI between Casino, Player, and Hidden  
+`/cdg auto` : Toggles auto showing of Player UI  
+  
+`/cdg stats` : Prints ranking of biggest wins and worst losses  
+`/cdg resetStats` : Resets rankings  
+  
+`/cdg ban <player>` : Adds player to the Ban list  
+`/cdg unban <player>` : Removes player from  the ban list  
+`/cdg resetBans` : Resets all bans  
+  
+`/cdg join <channel>` : Set up or join a custom gambling chat channel (should work for communities!)  
+`/cdg leave` : Leaves custom gambling channel  
+  
+`/cdg help` : Displays slash command help  
 
-`/cdg stats` : Prints ranking of biggest wins and worst losses
-`/cdg resetStats` : Resets rankings
-
-`/cdg ban <player>` : Adds player to the Ban list
-`/cdg unban <player>` : Removes player from  the ban list
-`/cdg resetBans` : Resets all bans
-
-`/cdg join <channel>` : Set up or join a custom gambling chat channel (should work for communities!)
-`/cdg leave` : Leaves custom gambling channel
-
-`/cdg help` : Displays slash command help
-
-
+  
 ## Source Code!!
 https://github.com/manistal/calmdownandgamble  
 [Calm Down] US-Magtheridon - Gambling guild with a raiding problem.   
