@@ -1,38 +1,42 @@
 
 # Calm Down and Gamble!
 
-[[images/CDG_Main.PNG]]
-[[images/CDG_Scores.PNG]]
+Because who really pays attention during trash anyways?
+
+Calm Down and Gamble is an addon that makes use of the `/roll` command in WoW so that you can gamble on the outcome of rolls, like playing dice! There are a number of game modes from High-Low (Lowest roll pays difference to Highest roll) to Yahtzee! The easy to use UI makes rolling, keeping track of rolls, and paying your friends when you lose, fun and easy!
+
+## The UI
+
+Calm Down and Gambling has 2 main UI configurations, "Casino Mode" and "Player Mode". You can toggle between the two UIs by right clicking on  the frame, or using the mini-map button. To show the UIs when hidden, you can use the mini-map button or `/cdg` 
+
+### Player Mode
 [[images/CDG_Small.PNG]]
 
+The Player UI will automatically pop up if another player starts a game with the Casino UI in your group. In player mode, you have 3 buttons:
 
-Because raids still have trash pulls, might as well gamble. Guild gambling Casino and Client UI!
+- Enter: Enters 1 in the chat box to register for the next round
+- Roll!: Performs the `/roll` for the correct range for the given game mode. 
+- Payout: Opens trade and enters the correct gold amount. *IMPORTANT This will never press the trade button or commit to a trade for you. The API is properly locked by Blizzard*
 
+### Casino Mode
 
-### Slash Commands (Updated!)
+[[images/CDG_Main.PNG]]
 
-**/cdg**   Toggle Casino/Client UI
+In Casino mode, the you can host new games for your friends! You'll notice you have the same Player UI at the top, but below you have:
 
-**/cdgm**  Toggle Casnio UI
+- Bet Amount Box: Sets the Gold amount for the next game (defaults to 100) 
+- NewGame | LastCall | StartRolls | Status:  This box toggles between the game modes, press `NewGame` to start a game, `LastCall` to start a 10 second timer before Rolls begin, `StartRolls` ends the timer immediately and starts, and `Status` prints in Chat who has not yet rolled. 
+- HiLo | LilOnes | < Game Mode >: This is another rotating toggle button, one for each game mode. Set this before pressing NewGame
+- Party | Raid | Say | Guild | CDG: Select the Chat Channel, CDG is a custom channel you can create with slash commands. 
+- Reset: Ends the current game and resets
 
-**/cdg join**    Join guild named private channel
+### Score Board 
 
-**/cdg join &lt;channel name&gt;**  Join custom channel
+[[images/CDG_Scores.PNG]]
 
-**/cdg leave**   Leave custom gambling channel
-
-**/cdg ban &lt;player name&gt;**  Ban player
-
-**/cdg unban &lt;player name&gt;** Unban player
-
-**/cdg resetStats**   Resets the leader boards
-
-**/cdg autoPop**   Disables auto pop up of client UI when round starts
-
+There's now a scoreboard so you can watch your friends roll! Ranks from winner to loser top-down. 
 
 ## GameModes
-There are 4 game modes togglable by continuing the press the game mode button.
-It will cycle through all 4 game modes. 
 
 #### High-Low
 Game Mode where the highest roller gets paid by the lowest roller the
@@ -51,37 +55,7 @@ Based on the classic game Yahtzee this game mode has players roll 5 digit
 numbers, in attempt to score Yahtzee!
 
 
-### Buttons
 
-*Game Stage Toggle* - Starts with "New Game" and toggles through the following:
-
-    *NewGame* - Start a new game of CalmDown and gamble with the current gold
-amount and game mode.
-
-    *LastCall* - If the game is currently accepting entries will set a timer and
-start rolls in 10 seconds. If the game is accepting rolls will print who still
-needs to roll. 
-
-    *StartRolls* - Start accepting Rolls immediately
-
-    *Roll Status* - Figure out who still needs to roll
-
-*Enter Me* - Will print a 1 in the current chat channel to enter you in the
-game
-
-*Roll for Me* - Will roll the correct range for you based on the game mode
-settings
-
-*Print Stats* - Prints the ranking history that the current users casino has
-presided over
-
-*Chat Channel Toggle* - Button name displays what channel the game is currently
-running in. Click button to cycle through chat options.
-
-*Game Mode Toggle* - Button name displays current game mode. Click button to
-toggle through options
-
-*Reset* - Stop the currently active game. 
 
 ## *New* Calm Down and Gamble CLIENT
 New with the latest release we've added a client window! If someone in your
