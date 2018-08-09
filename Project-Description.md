@@ -14,9 +14,9 @@ Calm Down and Gambling has 2 main UI configurations, "Casino Mode" and "Player M
 
 The Player UI will automatically pop up if another player starts a game with the Casino UI in your group. In player mode, you have 3 buttons:
 
-- Enter: Enters 1 in the chat box to register for the next round
-- Roll!: Performs the `/roll` for the correct range for the given game mode. 
-- Payout: Opens trade and enters the correct gold amount. *IMPORTANT This will never press the trade button or commit to a trade for you. The API is properly locked by Blizzard*
+- **Enter**: Enters 1 in the chat box to register for the next round
+- **Roll!**: Performs the `/roll` for the correct range for the given game mode. 
+- **Payout**: Opens trade and enters the correct gold amount. *IMPORTANT This will never press the trade button or commit to a trade for you. The API is properly locked by Blizzard*
 
 ### Casino Mode
 
@@ -24,11 +24,11 @@ The Player UI will automatically pop up if another player starts a game with the
 
 In Casino mode, the you can host new games for your friends! You'll notice you have the same Player UI at the top, but below you have:
 
-- Bet Amount Box: Sets the Gold amount for the next game (defaults to 100) 
-- NewGame | LastCall | StartRolls | Status:  This box toggles between the game modes, press `NewGame` to start a game, `LastCall` to start a 10 second timer before Rolls begin, `StartRolls` ends the timer immediately and starts, and `Status` prints in Chat who has not yet rolled. 
-- HiLo | LilOnes | < Game Mode >: This is another rotating toggle button, one for each game mode. Set this before pressing NewGame
-- Party | Raid | Say | Guild | CDG: Select the Chat Channel, CDG is a custom channel you can create with slash commands. 
-- Reset: Ends the current game and resets
+- **Bet Amount Box**: Sets the Gold amount for the next game (defaults to 100) 
+- **NewGame | LastCall | StartRolls | Status**:  This box toggles between the game modes, press `NewGame` to start a game, `LastCall` to start a 10 second timer before Rolls begin, `StartRolls` ends the timer immediately and starts, and `Status` prints in Chat who has not yet rolled. 
+- **HiLo | LilOnes | < Game Mode >**: This is another rotating toggle button, one for each game mode. Set this before pressing NewGame
+- **Party | Raid | Say | Guild | CDG**: Select the Chat Channel, CDG is a custom channel you can create with slash commands. 
+- **Reset**: Ends the current game and resets
 
 ### Score Board 
 
